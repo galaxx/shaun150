@@ -1,0 +1,1 @@
+import o from"./index-6086bdd3.js";import{_ as t,r,o as s,c,d as n}from"../../assets/app-ce99ca62.js";import"./BaseInputFile-3cfa1ad3.js";const a={components:{VerifyPage:o},emits:["update"]},p={class:"-m-5"};function i(_,m,f,d,l,u){const e=r("VerifyPage");return s(),c("div",p,[n(e)])}const g=t(a,[["render",i]]);export{g as default};
